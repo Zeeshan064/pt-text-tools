@@ -1,0 +1,1 @@
+{"description":"Small dependency-free helpers for Portuguese text: accents, slugs, counts and readability estimate.","exports":"./src/index.js","keywords":["portuguese","pt-br","pt-pt","text","slug","readability"],"license":"MIT","main":"src/index.js","name":"pt-text-tools","scripts":{"test":"node --test"},"type":"module","version":"0.1.0"}
